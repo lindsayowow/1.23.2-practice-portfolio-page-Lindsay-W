@@ -1,0 +1,57 @@
+/* Use CSS to center the form and add padding, borders, and spacing for 
+a polished look.  */
+
+body {
+  background: lightcoral;
+}
+
+.flex-container {
+  display: flex;
+  width: fit-content;        /* shrink to content */
+  flex-flow: column wrap;
+  padding: 20px;
+  border: 5px groove blueviolet;
+  margin: 0 auto;            /* center the whole box */
+justify-content: left;
+align-items: center;
+align-content: space-between;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.feedback {
+  width: 600px;
+  height: 50px;
+}
+
+.preview {
+    margin: 0 auto;            /* center the whole box */
+  display: flex;
+  width: fit-content;
+flex-flow: column wrap;
+justify-content: left;
+align-items: center;
+align-content: space-between;
+padding: 20px;
+  border: 5px ridge turquoise;
+}
+
+.preview p {
+    line-height: 1;
+    margin: 0;
+}
+
+.characters {
+  color: grey;
+}
+
+/* .container {  // experimenting with 2 columns, decided to leave it 1 per assignment instructions on centering. 
+  display: flex;
+  gap: 20px; /* optional spacing between columns 
+ } 
+
+ .flex-container, .preview {
+  flex: 1; /* makes them equal width 
+} */ 
